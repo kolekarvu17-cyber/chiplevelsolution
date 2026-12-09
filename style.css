@@ -1,0 +1,86 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header scroll transition */
+#header.scrolled {
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+#header.scrolled .nav-link {
+  color: #374151;
+}
+
+#header.scrolled .nav-link:hover {
+  color: #9333ea;
+}
+
+/* Mobile menu drawer transition */
+.sidebar-transition {
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+/* Floating Call Button (#callme) */
+#callme {
+  position: fixed;
+  right: 20px;
+  bottom: 100px;
+  width: 70px;
+  height: 70px;
+  z-index: 99990;
+  cursor: pointer;
+}
+
+#callmeMain {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: rgb(207, 8, 8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 0 0 0 rgba(207, 8, 8, 0.7);
+  animation: zcwmini2 1.5s infinite ease-out;
+}
+
+#callmeMain svg {
+  width: 30px;
+  height: 30px;
+  fill: #ffffff;
+  animation: zcwphone2 1.5s infinite ease-in-out;
+}
+
+@keyframes zcwmini2 {
+  0% {
+    box-shadow: 0 0 0 0 rgba(207, 8, 8, 0.75);
+  }
+  70% {
+    box-shadow: 0 0 0 20px rgba(207, 8, 8, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(207, 8, 8, 0);
+  }
+}
+
+@keyframes zcwphone2 {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(-18deg);
+  }
+  30% {
+    transform: rotate(15deg);
+  }
+  45% {
+    transform: rotate(-12deg);
+  }
+  60% {
+    transform: rotate(8deg);
+  }
+  75% {
+    transform: rotate(-4deg);
+  }
+}
